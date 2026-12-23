@@ -1,0 +1,39 @@
+{
+  "portfolio_ids": [
+    "P-037",
+    "P-038"
+  ],
+  "source_archive": "Graph_Theory_Counterexamples_Review.zip",
+  "archive_sha256": "91f0b84e6daa26cb1a9281e5ec04e054e6a58ddf6d5c138ae3aeb4f94ac30a51",
+  "copied_files": [
+    {
+      "path": "README.md",
+      "sha256": "742d84a42d99619cefe1557bb94154eda3ba92e3721c659fd0811e9a487b8fc7",
+      "modifications": "none"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "e1b4af584eca6c2343202e194924dd2e23fbd003ec9b6afa32b38fd7b795b073",
+      "modifications": "none"
+    },
+    {
+      "path": "data/theo-conjecture-22.json",
+      "sha256": "6a89597e3f25aae1b08d61c0d209abfa787fd4223dee91b4c821e77018ce1e59",
+      "modifications": "none"
+    },
+    {
+      "path": "data/txgraffiti-42.json",
+      "sha256": "aff94e4260a75937133ff3f390a0145e16a3ddc7c2cdbe23e89ba8a10ca789c7",
+      "modifications": "none"
+    }
+  ],
+  "new_files": [
+    "LICENSE",
+    "NOTICE.md",
+    "PROVENANCE.json",
+    "VERIFICATION.md",
+    "test_verifier.py",
+    ".gitignore"
+  ],
+  "scope": "finite certificate verification; no novel general-purpose search algorithm claim"
+}
